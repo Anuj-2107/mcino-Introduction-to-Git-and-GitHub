@@ -4,7 +4,7 @@
 
 # Author: Upkar Lidder (IBM)
 # Addtional Authors:
-# Anuj-2107
+# <your Github username>
 
 # Input:
 # p, principal amount
